@@ -1,12 +1,12 @@
 # sudotsu
 
-Tree service operator/owner. I also build things with LLMs and I'm learning in public. Built PWAs, websites, and AI systems over the last year by learning through trial and error, prompt engineering, automated sysems, 
+Tree service operator/owner. I also build things with LLMs and I'm learning in public. Built PWAs, websites, and AI systems over the last year by learning through trial and error, prompt engineering, and a lot of refactoring.
 
 ---
 
 ## What I Do
 
-I run a local tree service business - I climb trees and use chainsaws all day - and build web applications, mostly Next.js and Vercel-based PWAs so far. Spent the last decade doing SEO and video marketing for my dad's web dev clients - drone videography, optimization, all that. Over the past year I've really committed to coding fundamentals after years of copy/pasting pentest stuff (poorly), now I've learned enough to know how much I don't know, which is immense. Still working on it. Learned to work effectively with LLMs without letting them drive the work although they do the heavy lifting for sure. 
+I run a local tree service business - I climb trees and use chainsaws all day - and build web applications, mostly Next.js and Vercel-based PWAs so far. Spent the last decade doing SEO and video marketing which helps a lot when launching small web projects.
 
 ---
 
@@ -24,10 +24,15 @@ I run a local tree service business - I climb trees and use chainsaws all day - 
 
 ## Recent Work
 
-- [claude-h1ve](https://github.com/sudotsu/claude-h1ve) — Public template. Proprietary work split into public and private versions as I figure out if it's useful for people and if so, where to post it.
+- [ai-toolshed](https://github.com/sudotsu/ai-toolshed) — A small collection of AI utilities, demos, and playground code I build while experimenting with new models and prompts.
+- [claude-h1ve](https://github.com/sudotsu/claude-h1ve) — Public template. Proprietary work split into public and private versions as I figure out what helps people and where to put value.
+- [tahoegpt](https://github.com/sudotsu/tahoegpt) — An assistant/project for local knowledge and task automation around Tahoe-related info and workflows.
+- [gemini-core-skills](https://github.com/sudotsu/gemini-core-skills) — Core skillset and examples for integrating with Gemini-like assistants.
+- [opend-ai](https://github.com/sudotsu/opend-ai) — Core API / service integrations and reference implementations for the OpenD projects.
+- [opend-cli](https://github.com/sudotsu/opend-cli) — Command-line tooling to interact with opend-ai services and local workflows.
 - [kenowheel](https://kenowheel.vercel.app) — Keno wheeling tool built and deployed.
 - [USS Omaha](https://uss-omaha.vercel.app) — Took a basic PowerPoint I was given, built an interactive, functional webpage for a client.
-- [Omaha Tree Care](https://omahatreecare.com) — My company's site. Built it after realizing GoDaddy's site builder was SEO poison. It's actually how I learned how to use IDEs, GitHub, etc (as someone who publishes now, been a lurker for years).
+- [Omaha Tree Care](https://omahatreecare.com) — My company's site. Built it after realizing GoDaddy's site builder was SEO poison. It's actually how I learned how to use IDEs, GitHub, etc (as starter projects go).
 
 More tools/projects always in the works.
 
@@ -38,13 +43,13 @@ More tools/projects always in the works.
 - Spent years on pentesting and security testing—learned by doing, mostly wrong.
 - Built HTML sites for my dad's clients when I was a kid. Stopped coding for a long time.
 - Came back to it through LLMs about a year ago, decided to learn the actual concepts and understand the fundamentals/philosophies so I'm not just letting AI carry me.
-- Built entire AI systems, but my biggest projects got ahead of me and I didn't even know what I was adding or changing anymore. Took 6 months to learn the concepts properly, now I'm rebuilding them.
+- Built entire AI systems, but my biggest projects got ahead of me and I didn't even know what I was adding or changing anymore. Took 6 months to learn the concepts properly, now I'm rebuilding the architecture more deliberately.
 
 ---
 
 ## What I Want to Learn
 
-I can make things but I have no idea how to actually get them in front of people or make money off them. Most things I give away as it's just as much a goal to contribute if I can as well as possibly generating additional income.
+I can make things but I have no idea how to actually get them in front of people or make money off them. Most things I give away as it's just as much a goal to contribute if I can as well as possibly build toward something sustainable.
 
 - "Shipping" digital products and actually getting them live where people use them
 - Getting first users, getting feedback, iterating
@@ -67,4 +72,4 @@ This is *the issue* for me right now. I can make things and I want to make a liv
 
 ## Open To
 
-I'm grateful to be able to make stuff and I'll keep learning. I'm open to collaboration, contributions, or sharing whatever knowledge I do have in regards to LLM-collaboration. Thanks for any feedback, forks, reviews, anything.
+I'm grateful to be able to make stuff and I'll keep learning. I'm open to collaboration, contributions, or sharing whatever knowledge I do have in regards to LLM-collaboration. Thanks for any feedback or pointers.
