@@ -25,14 +25,14 @@ I run a local tree service business - I climb trees and use chainsaws all day - 
 ## Recent Work
 
 - [ai-toolshed](https://github.com/sudotsu/ai-toolshed) — A small collection of AI utilities, demos, and playground code I build while experimenting with new models and prompts.
-- [claude-h1ve](https://github.com/sudotsu/claude-h1ve) — Public template. Proprietary work split into public and private versions as I figure out what helps people and where to put value.
-- [tahoegpt](https://github.com/sudotsu/tahoegpt) — An assistant/project for local knowledge and task automation around Tahoe-related info and workflows.
-- [gemini-core-skills](https://github.com/sudotsu/gemini-core-skills) — Core skillset and examples for integrating with Gemini-like assistants.
-- [opend-ai](https://github.com/sudotsu/opend-ai) — Core API / service integrations and reference implementations for the OpenD projects.
+- [claude-h1ve](https://github.com/sudotsu/claude-h1ve) — Public template. Proprietary work split into public and private versions as I figure out what helps people and where to put value. "H1ve" is like the name implies. It's a system that acts as a hive mind for all machines you own and use LLMs on so they're all in sync at all times.
+- [tahoegpt](https://github.com/sudotsu/tahoegpt) — An assistant/project for local knowledge and task automation around Tahoe-related info and workflows. Built it for a friend who owns a Tahoe. The model learns about and remembers every detail about the truck as time goes on. It will say "it's probably the alternator since you already replaced the battery some weeks ago."
+- [gemini-core-skills](https://github.com/sudotsu/gemini-core-skills) — Core skillset and examples for integrating with Gemini-like assistants. Deprecated since Google sunsetted gemini cli (RIP).
+- [opend-ai](https://github.com/sudotsu/opend-ai) — Uncensored model using a claude-code style UI. Core API / service integrations and reference implementations for the OpenD projects. 
 - [opend-cli](https://github.com/sudotsu/opend-cli) — Command-line tooling to interact with opend-ai services and local workflows.
-- [kenowheel](https://kenowheel.vercel.app) — Keno wheeling tool built and deployed.
-- [USS Omaha](https://uss-omaha.vercel.app) — Took a basic PowerPoint I was given, built an interactive, functional webpage for a client.
-- [Omaha Tree Care](https://omahatreecare.com) — My company's site. Built it after realizing GoDaddy's site builder was SEO poison. It's actually how I learned how to use IDEs, GitHub, etc (as starter projects go).
+- [kenowheel](https://kenowheel.vercel.app) — Keno wheeling tool built and deployed. Wanted to know if AI can even help with gambling...it can.
+- [USS Omaha](https://uss-omaha.vercel.app) — Took a basic PowerPoint I was given, built an interactive, functional webpage for a client. Complete with an "admin command center" page only they have access to where they can edit, remove, or add anything to the site using a simplified UI instead of raw code (and to keep it completely transparent they can toggle "god mode" to see and interact with raw code).
+- [Omaha Tree Care](https://omahatreecare.com) — My tree service company's site (Midwest Roots Tree Services). Built it after realizing GoDaddy's site builder was SEO poison. It's actually how I learned how to use IDEs, GitHub, etc (as starter projects go). That was about a year ago. Now the site functions as a collection of very expansive tools for homeowners that allow them to understand when and when not to hire a pro, how much they'd be looking at spending, identify species and that species info breakdown, common tree issues and ailments by species for our state (NE), and a hazard assessment tool using 4-5 multiple choice questions to guage the severity and urgency of their tree care needs.
 
 More tools/projects always in the works.
 
