@@ -30,7 +30,7 @@ My business site, with five free homeowner tools for hazards, tree problems, spe
 
 **Courses**
 [dontlearntocode](https://stackmastery-seven.vercel.app) (early): the AI is the actor and you're the director. It's for people who've committed, with actual syntax on day one.
-[Retiree Business Blueprint](https://github.com/sudotsu/retiree-small-business) (in development): for adults 60 to 75 building a business from what they already know, with a [platform](https://github.com/sudotsu/silver-startup-platform) designed for seniors.
+**Retiree Small Business** (in development): for adults 50 and up building a business from what they already know.
 
 **Smaller stuff**
 [bios-pw](https://github.com/sudotsu/bios-pw): on-device BIOS/UEFI recovery candidates
